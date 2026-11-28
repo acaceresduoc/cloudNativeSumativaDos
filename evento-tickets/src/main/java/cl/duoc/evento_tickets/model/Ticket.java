@@ -1,3 +1,5 @@
+package cl.duoc.evento_tickets.model;
+
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -10,7 +12,7 @@ public class Ticket {
     private String eventName;
     private String holderName;
     private BigDecimal price;
-    private LocalDateTime createAt;
+    private LocalDateTime createdAt;
 
     public Ticket() {
     }
@@ -88,6 +90,4 @@ public class Ticket {
     public void setCreatedAt(LocalDateTime createdAt) {
         this.createdAt = createdAt;
     }
-    }
-
 }

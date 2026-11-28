@@ -1,6 +1,6 @@
-package cl.duoc.eventos.service;
+package cl.duoc.evento_tickets.service;
 
-import cl.duoc.eventos.model.Ticket;
+import cl.duoc.evento_tickets.model.Ticket;
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;

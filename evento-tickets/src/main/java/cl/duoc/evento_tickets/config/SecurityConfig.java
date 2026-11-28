@@ -1,4 +1,4 @@
-package cl.duoc.eventos.config;
+package cl.duoc.evento_tickets.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

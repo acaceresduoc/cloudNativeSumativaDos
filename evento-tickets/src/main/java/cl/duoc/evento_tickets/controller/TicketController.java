@@ -1,7 +1,7 @@
-package cl.duoc.eventos.controller;
+package cl.duoc.evento_tickets.controller;
 
-import cl.duoc.eventos.model.Ticket;
-import cl.duoc.eventos.service.TicketService;
+import cl.duoc.evento_tickets.model.Ticket;
+import cl.duoc.evento_tickets.service.TicketService;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
